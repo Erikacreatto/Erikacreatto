@@ -18,9 +18,11 @@ Tenho desenvolvido projetos acadêmicos envolvendo análise, tratamento e explor
 
 ### Projetos em destaque
 
-- **Machine Learning Uber:** análise de dados, previsão de tarifas e avaliação de modelos de Machine Learning.
-- **SerenaMente:** desenvolvimento de aplicação mobile.
-- **EcoAção:** aplicação mobile voltada à organização de ações ambientais.
+- **Classificação Bancária (ML):** predição de contratação de depósitos com 7 algoritmos de Machine Learning, validação de hiperparâmetros e dashboard interativo em Streamlit.
+- **Machine Learning Uber:** análise exploratória de dados, previsão de tarifas e avaliação comparativa de modelos de regressão.
+- **Monitoramento IoT com ESP32 & MQTT:** aplicativo mobile em React Native (TypeScript) para telemetria em tempo real (temperatura/umidade) e acionamento remoto integrado ao Wokwi.
+- **SerenaMente:** aplicativo mobile de bem-estar desenvolvido com React Native e TypeScript, com foco em experiência do usuário e arquitetura limpa.
+- **EcoAção:** aplicativo mobile em Java/Android com Firebase para organização de mutirões e ações ambientais comunitárias.
 
 ---
 
